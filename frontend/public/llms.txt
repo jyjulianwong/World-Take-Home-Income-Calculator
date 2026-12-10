@@ -1,0 +1,13 @@
+# World Take-Home Income Comparison
+
+> Compare estimated take-home salaries for a job role across two countries, accounting for local income tax and mandatory contributions. The user enters a job role (with seniority, company and sector) and two countries; the app searches for salary data in each country, applies local tax rules and returns estimated annual and monthly take-home pay side by side. Figures are LLM-assisted estimates, not financial advice.
+
+## Use
+
+- [Web app](https://world-take-home-income-calculator.jyjwong.com/): The comparison tool.
+
+## Docs and source
+
+- [README](https://github.com/jyjulianwong/World-Take-Home-Income-Calculator/blob/main/README.md): Setup and usage.
+- [Architecture](https://github.com/jyjulianwong/World-Take-Home-Income-Calculator/blob/main/ARCHITECTURE.md): Design of the React frontend and FastAPI backend.
+- [GitHub repository](https://github.com/jyjulianwong/World-Take-Home-Income-Calculator): Source code.
